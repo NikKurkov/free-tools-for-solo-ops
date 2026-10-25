@@ -132,7 +132,7 @@ The difference between a solo operator and a solo operator with leverage. Start 
 | Tool | What it does | Free model |
 |------|--------------|------------|
 | [agentpulse](https://github.com/StefanYasin/agentpulse) *(mine)* | Read-only dashboard for a Hermes cron fleet: what ran, what failed, and what runs next. | Self-hosted, open source |
-| [Ansible](https://docs.ansible.com/) | Agentless configuration management over SSH; a playbook is a runbook that actually executes. | Self-hosted, open source |
+| [Ansible](https://github.com/ansible/ansible) | Agentless configuration management over SSH; a playbook is a runbook that actually executes. | Self-hosted, open source |
 | [AutoHotkey](https://www.autohotkey.com/) | Windows macro and hotkey scripting for repetitive GUI tasks that never grew a command line. | Free, open source |
 | [chezmoi](https://www.chezmoi.io/) | Dotfiles and machine bootstrap from one Git repository, with templating for per-host differences. | Self-hosted, open source |
 | [jq](https://jqlang.org/) | JSON filtering on the command line, the difference between parsing an API and eyeballing it. | Self-hosted, open source |

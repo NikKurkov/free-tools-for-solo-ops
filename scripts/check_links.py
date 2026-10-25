@@ -18,7 +18,7 @@ HEADERS = {
     "Accept-Language": "en-CA,en;q=0.9",
 }
 TIMEOUT = 30
-RETRIES = 3
+RETRIES = 4
 WORKERS = 8
 
 LINK = re.compile(r"\[[^\]]*\]\((https?://[^)\s]+)\)")
@@ -43,7 +43,7 @@ def check(url):
                 return url, r.status_code, None
             last = "HTTP %s" % r.status_code
             if r.status_code in (403, 429):
-                time.sleep(2 + attempt * 3)
+                time.sleep(3 + attempt * 4)
                 continue
             return url, r.status_code, last
         except Exception as exc:  # noqa: BLE001 - report any transport failure
