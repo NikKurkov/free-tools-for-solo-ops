@@ -86,6 +86,7 @@ Tools that tell you something broke, and ideally tell you before a client does. 
 | [Prometheus](https://prometheus.io/) | Pull-based metrics and a query language worth learning once, because every exporter speaks its format. | Self-hosted, open source |
 | [rackpulse](https://github.com/StefanYasin/rackpulse) *(mine)* | Health checks and provisioning for old Dell PowerEdge hosts on ESXi 6.7, where vendor tooling stopped. | Self-hosted, open source |
 | [Uptime Kuma](https://uptime.kuma.pet/) | Self-hosted uptime checks with a status page and notifications a client can read without training. | Self-hosted, open source |
+| [SiteWatcher](https://github.com/NikKurkov/sitewatcher) | Website availability and response-time history, TLS certificate and domain expiry checks, and public status pages. | Self-hosted, MIT; requires your own hosting |
 
 ## Backups and restore
 
